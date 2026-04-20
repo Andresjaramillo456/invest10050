@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Colombia Film Investment · Law 814 — JGA Abogados</title>
+<meta name="description" content="Structure your international co-production under Colombia's Law 814: 57.75% tax credit, no bridge financing, no FX risk, full budget from day one.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://invest10050.jgaabogados.com/">
+<meta property="og:title" content="Colombia Film Investment · Law 814 — JGA Abogados">
+<meta property="og:description" content="100 invested. 150 on screen. A structurally efficient co-production vehicle under Colombia's Film Investment Law.">
+<meta property="og:image" content="https://invest10050.jgaabogados.com/og.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Colombia Film Investment · Law 814 — JGA Abogados">
+<meta name="twitter:description" content="100 invested. 150 on screen. Structure your co-production under Colombia's Law 814.">
+
+<!-- Favicon: JGA SVG -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='22' font-family='Arial Black,sans-serif' font-weight='900' font-size='14' fill='white' text-anchor='middle' letter-spacing='-1'%3EJGA%3C/text%3E%3C/svg%3E">
+
+<!-- Vercel Analytics -->
+<script defer src="/_vercel/insights/script.js"></script>
+
+<!-- html2pdf -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --k:#0A0A0A;--w:#FFFFFF;--cream:#FAF8F4;--warm:#F0EDE6;--line:#DDD8CF;
+  --gold:#8C6A2C;--vd:#1A5C38;--rj:#8B1A1A;--az:#1A3A6B;--col:#F5C800;
+  --az-light:#EEF2FA;--vd-light:#F0F8F4;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--cream);color:var(--k);font-size:14px;line-height:1.6;}
+#app{max-width:860px;margin:0 auto;padding:0 0 80px;}
+
+/* PRINT */
+
+.lang-en .show-es,.lang-es .show-en{display:none;}
+
+@media print{
+  .no-print{display:none!important;}
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
+  @page{size:A4;margin:14mm 16mm;}
+
+  body{background:#fff!important;font-size:10.5px;color:#0A0A0A!important;}
+  #app{max-width:100%;padding:0;}
+
+  /* Hero — invert: white bg, black text */
+  .hero{background:#fff!important;border-bottom:3px solid #0A0A0A;padding:1.2rem 1.5rem;}
+  .hero-eyebrow{color:#555!important;}
+  .hero-title{font-size:2rem;color:#0A0A0A!important;}
+  .hero-title em{color:#1A3A6B!important;border-bottom:3px solid #F5C800;}
+  .hero-sub{color:#444!important;}
+  .badge{color:#333!important;border-color:#999!important;background:#f5f5f5!important;}
+  .badge.hi{color:#1A3A6B!important;border-color:#1A3A6B!important;background:#EEF2FA!important;}
+
+  /* Calculator — already white, fine */
+  .calc-wrap{background:#fff!important;border-color:#ccc!important;}
+  .sec-title{color:#0A0A0A!important;}
+  .sec-eyebrow{color:#666!important;}
+  .slider-val{color:#1A3A6B!important;}
+  input[type=range]{display:none;} /* hide sliders in print */
+
+  /* Show slider value as static text instead */
+  .slider-top{justify-content:space-between;border-bottom:1px solid #eee;padding-bottom:.3rem;margin-bottom:.2rem;}
+
+  /* Mechanic (blue sections) — convert to bordered light box */
+  .mechanic{background:#EEF2FA!important;color:#0A0A0A!important;border:2px solid #1A3A6B;margin:0;}
+  .mech-eyebrow{color:#1A3A6B!important;}
+  .mb-val.light{color:#0A0A0A!important;}
+  .mb-val.dark{color:#0A0A0A!important;}
+  .mb-lbl.light{color:#555!important;}
+  .mb-sub.light{color:#777!important;}
+  .mech-op.plus{color:#555!important;}
+  .mech-op.eq{color:#1A3A6B!important;}
+  .mech-op.arr{color:#555!important;}
+  .mech-block.foreign,.mech-block.fund{background:#fff!important;border-color:#ccc!important;}
+  .mech-block.total{background:#F5C800!important;}
+  .kpi-grid{background:#ccc!important;}
+  .kpi-cell{background:#EEF2FA!important;}
+  .kpi-lbl{color:#555!important;}
+  .kpi-val{color:#0A0A0A!important;}
+  .kpi-val.gold{color:#8C6A2C!important;}
+  .kpi-val.green{color:#1A5C38!important;}
+
+  /* Gap section blue → light */
+  [style*="background:var(--az)"]{background:#EEF2FA!important;color:#0A0A0A!important;}
+  [style*="color:rgba(255,255,255"]{color:#333!important;}
+  [style*="color:#fff"]{color:#0A0A0A!important;}
+  [style*="color:var(--col)"]{color:#8C6A2C!important;}
+
+  /* Comparison table */
+  .comp-wrap{background:#fff!important;}
+  .comp-table th.hi{background:#1A3A6B!important;color:#F5C800!important;}
+  .comp-table td.hi{background:#EEF2FA!important;}
+
+  /* Steps */
+  .steps-wrap{background:#fff!important;border-color:#ccc!important;}
+  .dark-steps{background:#EEF2FA!important;}
+  .dark-steps .step-action{color:#0A0A0A!important;}
+  .dark-steps .step-detail{color:#333!important;}
+  .dark-steps .step-legal{color:#666!important;}
+  .step-num.key{background:#1A3A6B!important;color:#fff!important;}
+  .step-hi{background:#F5C800!important;color:#0A0A0A!important;display:inline;}
+
+  /* Legal cards */
+  .legal-wrap{background:#f9f9f9!important;}
+  .legal-card{border-top-color:#1A3A6B!important;}
+  .legal-card-title{color:#1A3A6B!important;}
+
+  /* Timeline */
+  .tl-row.key .tl-label{color:#1A3A6B!important;font-weight:700;}
+  .tl-row.key .tl-num,.tl-row.key .tl-time{color:#1A3A6B!important;}
+
+  /* Contact → light */
+  .contact-wrap{background:#EEF2FA!important;}
+  .contact-jga-name{color:#0A0A0A!important;}
+  .contact-jga-tagline{color:#444!important;}
+  .contact-line{color:#333!important;}
+  .contact-disc{color:#666!important;}
+  .contact-details-title{color:#555!important;}
+
+  /* Tables */
+  .comp-table{border-collapse:collapse;}
+  .comp-table td,.comp-table th{border:1px solid #ccc!important;}
+
+  /* Note boxes */
+  .note{background:#fffbee!important;border-color:#8C6A2C!important;}
+
+  /* Page breaks */
+  .comp-wrap,.steps-wrap,.legal-wrap,.tl-wrap{page-break-inside:avoid;}
+  .hero{page-break-after:avoid;}
+}
+
+/* LANG BAR */
+.lang-bar{background:var(--w);border-bottom:2px solid var(--k);position:sticky;top:0;z-index:200;padding:.55rem 1.5rem;display:flex;align-items:center;justify-content:space-between;}
+.brand-wrap{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem;}
+.brand-jga{font-family:'Montserrat',sans-serif;font-size:3.2rem;font-weight:900;letter-spacing:-.03em;color:var(--k);line-height:1;display:block;}
+.brand-sub{font-family:'Montserrat',sans-serif;font-size:.38rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#777;line-height:1.6;display:block;width:fit-content;}
+.lang-right{display:flex;align-items:center;gap:.8rem;}
+.lang-btns{display:flex;}
+.lang-btn{font-family:'Montserrat',monospace;font-size:.55rem;font-weight:600;letter-spacing:.1em;padding:.3rem .65rem;background:none;color:#888;border:1px solid var(--line);border-right:none;cursor:pointer;transition:all .15s;text-transform:uppercase;}
+.lang-btn:last-child{border-right:1px solid var(--line);}
+.lang-btn.on{background:var(--k);color:var(--w);border-color:var(--k);}
+.print-btn{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.32rem .85rem;background:var(--k);color:var(--w);border:none;cursor:pointer;}
+
+/* HERO */
+.hero{background:var(--w);border-bottom:3px solid var(--k);padding:2.8rem 2rem 2rem;}
+.hero-eyebrow{font-size:.52rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#888;margin-bottom:1rem;text-align:left;}
+.hero-title{font-family:'Montserrat',sans-serif;font-size:clamp(2rem,5.5vw,3.4rem);font-weight:900;color:var(--k);line-height:1.0;letter-spacing:-.02em;text-transform:uppercase;margin-bottom:.9rem;text-align:left;}
+.hero-title em{color:var(--az);font-style:normal;border-bottom:4px solid var(--col);}
+.hero-sub{font-size:.88rem;font-weight:400;color:#555;max-width:100%;line-height:1.75;margin-top:.6rem;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.4rem;}
+.badge{font-size:.48rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.28rem .7rem;border:1.5px solid var(--line);color:#777;}
+.badge.hi{border-color:var(--az);color:var(--az);background:var(--az-light);}
+
+/* CALCULATOR */
+.calc-wrap{background:var(--w);border-bottom:1px solid var(--line);padding:2rem;}
+.sec-eyebrow{font-size:.5rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#999;margin-bottom:.7rem;text-align:left;}
+.sec-title{font-family:'Montserrat',sans-serif;font-size:1.3rem;font-weight:800;letter-spacing:-.01em;margin-bottom:1.4rem;text-transform:uppercase;text-align:left;}
+
+.slider-wrap{margin-bottom:1.2rem;}
+.slider-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.4rem;}
+.slider-lbl{font-size:.75rem;font-weight:600;color:#444;}
+.slider-val{font-family:'Montserrat',sans-serif;font-size:1.5rem;font-weight:800;color:var(--k);}
+input[type=range]{width:100%;cursor:pointer;accent-color:var(--az);height:3px;}
+.slider-ticks{display:flex;justify-content:space-between;font-size:.48rem;font-weight:500;color:#aaa;letter-spacing:.06em;margin-top:.2rem;}
+
+.receive-row{margin-bottom:1.4rem;}
+.receive-lbl{font-size:.7rem;font-weight:600;color:#444;margin-bottom:.4rem;}
+.receive-btns{display:flex;}
+.recv-btn{font-size:.55rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .9rem;background:var(--w);color:#888;border:1.5px solid var(--line);border-right:none;cursor:pointer;transition:all .12s;}
+.recv-btn:last-child{border-right:1.5px solid var(--line);}
+.recv-btn.on{background:var(--az);color:var(--w);border-color:var(--az);}
+
+/* MECHANIC VISUAL */
+.mechanic{background:var(--az);padding:1.6rem;margin-bottom:1.2rem;}
+.mech-eyebrow{font-size:.5rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#6A8AC8;margin-bottom:1rem;}
+.mech-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:.4rem;margin-bottom:1.4rem;}
+.mech-block{padding:.9rem .6rem;text-align:center;}
+.mech-block.foreign{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);}
+.mech-block.fund{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);}
+.mech-block.total{background:var(--col);border:none;}
+.mech-block.cic{background:rgba(26,92,56,.6);border:1px solid rgba(74,162,74,.3);}
+.mech-op{font-size:1.6rem;font-weight:800;text-align:center;}
+.mech-op.plus{color:rgba(255,255,255,.3);}
+.mech-op.eq{color:var(--col);font-size:2rem;}
+.mech-op.arr{color:rgba(255,255,255,.25);}
+.mb-lbl{font-size:.46rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.3rem;}
+.mb-lbl.light{color:rgba(255,255,255,.5);}
+.mb-lbl.dark{color:rgba(0,0,0,.5);}
+.mb-val{font-family:'Montserrat',sans-serif;font-size:1.4rem;font-weight:800;line-height:1;}
+.mb-val.light{color:#fff;}
+.mb-val.dark{color:var(--k);}
+.mb-sub{font-size:.52rem;font-weight:500;margin-top:.2rem;}
+.mb-sub.light{color:rgba(255,255,255,.45);}
+.mb-sub.dark{color:rgba(0,0,0,.45);}
+
+/* KPI GRID inside mechanic */
+.kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(255,255,255,.1);}
+.kpi-cell{background:rgba(255,255,255,.07);padding:.8rem .9rem;}
+.kpi-lbl{font-size:.46rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.3rem;}
+.kpi-val{font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:800;color:#fff;}
+.kpi-val.gold{color:var(--col);}
+.kpi-val.green{color:#5ABA5A;}
+
+/* NOTE */
+.note{background:var(--warm);border-left:3px solid var(--gold);padding:.8rem 1rem;font-size:.72rem;color:#555;line-height:1.65;margin:.8rem 0;}
+.note strong{color:var(--k);}
+
+/* COMPARISON */
+.comp-wrap{padding:2rem;border-bottom:1px solid var(--line);background:var(--w);}
+.comp-table{width:100%;border-collapse:collapse;margin-top:.5rem;}
+.comp-table th{font-size:.5rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:.65rem .8rem;text-align:left;border-bottom:2px solid var(--k);color:#555;}
+.comp-table th.hi{background:var(--az);color:var(--col);}
+.comp-table td{padding:.55rem .8rem;border-bottom:1px solid var(--line);font-size:.78rem;vertical-align:top;font-weight:400;color:var(--k);text-align:left;}
+.comp-table tr:last-child td{border-bottom:none;}
+.comp-table td.hi{background:var(--az-light);font-weight:600;color:var(--k);}
+.comp-table td.metric{font-size:.68rem;font-weight:700;color:#666;letter-spacing:.04em;text-transform:uppercase;}
+.yes{color:var(--vd);font-weight:700;}
+.no{color:var(--rj);}
+.na{color:#999;font-style:italic;}
+
+/* STEPS */
+.steps-wrap{padding:2rem;background:var(--w);border-bottom:1px solid var(--line);}
+.step{display:flex;gap:.9rem;padding:.85rem 0;border-bottom:1px solid var(--line);}
+.step:last-child{border-bottom:none;}
+.dark-steps .step-action{color:#fff!important;}.dark-steps .step-detail{color:rgba(255,255,255,.82)!important;}.dark-steps .step-legal{color:rgba(255,255,255,.4)!important;}.dark-steps .step .tg-lbl{color:rgba(255,255,255,.7)!important;}
+.step-num{width:26px;height:26px;background:var(--line);color:var(--k);display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:800;flex-shrink:0;margin-top:.15rem;}
+.step-num.key{background:var(--az);color:var(--w);}
+.step-body{flex:1;}
+.step-action{font-weight:700;font-size:.85rem;margin-bottom:.25rem;}
+.step-detail{font-size:.75rem;color:#555;line-height:1.65;}
+.step-legal{font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#aaa;margin-top:.3rem;}
+.step-hi{background:var(--col);padding:.18rem .5rem;font-weight:800;color:var(--k);}
+
+/* LEGAL */
+.legal-wrap{padding:2rem;background:var(--cream);border-bottom:1px solid var(--line);}
+.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:.5rem;}
+.legal-card{background:var(--w);border:1px solid var(--line);border-top:3px solid var(--az);padding:.9rem 1rem;}
+.legal-card-title{font-size:.52rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--az);margin-bottom:.4rem;}
+.legal-card-text{font-size:.75rem;color:#555;line-height:1.65;}
+
+/* TIMELINE */
+.tl-wrap{padding:2rem;background:var(--w);border-bottom:1px solid var(--line);}
+.tl-row{display:grid;grid-template-columns:24px 1fr auto;gap:.7rem;align-items:start;padding:.55rem 0;border-bottom:1px solid var(--line);}
+.tl-row:last-child{border-bottom:none;}
+.tl-num{font-size:.65rem;font-weight:800;color:#bbb;padding-top:.1rem;}
+.tl-label{font-size:.78rem;color:#444;line-height:1.5;}
+.tl-time{font-size:.55rem;font-weight:700;letter-spacing:.06em;color:#aaa;text-align:right;padding-top:.1rem;white-space:nowrap;}
+.tl-row.key .tl-num{color:var(--az);}
+.tl-row.key .tl-label{color:var(--k);font-weight:700;}
+.tl-row.key .tl-time{color:var(--az);}
+
+/* CONTACT + FOOTER */
+.contact-wrap{padding:2rem;background:var(--az);border-bottom:none;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start;}
+.contact-jga{color:var(--w);}
+.contact-jga-name{font-size:2.2rem;font-weight:900;letter-spacing:-.02em;line-height:1;margin-bottom:.3rem;}
+.contact-jga-tagline{font-size:.48rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.5);line-height:1.6;}
+.contact-details{color:var(--w);}
+.contact-details-title{font-size:.5rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.6rem;}
+.contact-line{font-size:.82rem;font-weight:500;color:rgba(255,255,255,.85);margin-bottom:.3rem;}
+.contact-line a{color:var(--col);text-decoration:none;font-weight:700;}
+.contact-disc{font-size:.62rem;color:rgba(255,255,255,.35);line-height:1.6;margin-top:1.2rem;grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:.8rem;}
+
+@media(max-width:600px){
+  .legal-grid,.contact-grid{grid-template-columns:1fr;}
+  .kpi-grid{grid-template-columns:1fr 1fr;}
+  .mech-flow{grid-template-columns:1fr auto 1fr auto 1fr;overflow-x:auto;}
+  .hero-title{font-size:1.8rem;}
+}
+
+/* FAQ */
+.faq-wrap{background:var(--w);padding:1.6rem;border-top:3px solid var(--k);}
+.faq-item{border-bottom:1px solid var(--line);padding:.9rem 0;}
+.faq-item:last-child{border-bottom:none;}
+.faq-q{font-size:.82rem;font-weight:700;color:var(--k);cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;line-height:1.45;}
+.faq-q::after{content:"+";font-size:1.1rem;font-weight:300;color:var(--az);flex-shrink:0;transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{font-size:.78rem;color:#555;line-height:1.7;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.open .faq-a{max-height:300px;padding-top:.6rem;}
+
+/* Floating CTA */
+.fab{position:fixed;bottom:1.4rem;right:1.4rem;z-index:999;display:flex;flex-direction:column;gap:.5rem;align-items:flex-end;}
+.fab-btn{display:flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border:none;border-radius:2rem;font-family:'Montserrat',sans-serif;font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;box-shadow:0 3px 12px rgba(0,0,0,.22);transition:transform .15s,box-shadow .15s;white-space:nowrap;}
+.fab-btn:hover{transform:translateY(-2px);box-shadow:0 5px 18px rgba(0,0,0,.28);}
+.fab-wa{background:#25D366;color:#fff;}
+.fab-mail{background:var(--az);color:#fff;}
+@media print{.fab{display:none!important;}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const T={
+  en:{
+    eyebrow:"Colombia · Ley 814 de 2003",
+    heroTitle:"100 INVESTED.<br><em>150 ON SCREEN.</em>",
+    heroSub:"A structurally efficient co-production vehicle under Colombia's Film Investment Law. More budget from day one — no bridge financing, no exchange risk, no waiting.",
+    badges:["Law 814 · 2003","57.75% Tax Credit","No Bridge Financing","No FX Risk","Day-1 Budget"],
+    modelEyebrow:"The Model",
+    tablesEyebrow:"Decree 1080/2015 as amended by Decree 525/2021 · Art. 2.10.1.7",
+    tablesTitle:"Colombian participation requirements in co-productions",
+    tablesIntro:"The following tables set out the minimum Colombian artistic and technical roles required for recognition as a national product (Certificado de Producto Nacional), according to the Colombian economic participation percentage and type of work. These requirements apply to feature-length co-productions (largometraje). If the co-production includes a Colombian director, that individual counts as two artistic participations.",
+    sineLabel:"Sine qua non — Non-negotiable requirement",
+    sineTitle:"A Colombian lead actor or protagonist is always required.",
+    sineText:`The Colombian protagonist or lead actor is a <strong style="color:#fff;">mandatory condition</strong> at every level of economic participation — it is not interchangeable with any other role and cannot be substituted, combined, or offset by any other artistic or technical position. Additionally, the project must include Colombian <strong style="color:#fff;">lead creatives</strong> in key positions. Both conditions — protagonist or main character (20% to 40%) <em style="color:var(--col);">and</em> lead creatives depending on participation level — are required independently. Neither satisfies the other.`,
+    table1Title:"Table 1 · Artistic roles — Feature film",
+    table2Title:"Table 2 · Technical roles — Feature film",
+    tableHdrType:"Type of work",
+    tableHdr1:"CO economic participation 20–40%",
+    tableHdr2:"41–60%",
+    tableHdr3:">60%",
+    tableRows:["Fiction","Documentary","Animation"],
+    tableArtRoles:["2 roles","3 roles","4 roles"],
+    tableTechFiction:["3 roles","5 roles","6 roles"],
+    tableTechOther:["2 roles","3 roles","4 roles"],
+    tableArtNote:"<strong>Eligible artistic roles:</strong> Director, screenwriter, director of photography, art director, <strong>lead actor/protagonist (always required at 20–40%)</strong>, supporting actor with speaking lines, casting director, music composer.",
+    tableTechNote:"<strong>Eligible technical roles:</strong> Executive producer, production director, production manager, camera operator, sound supervisor, set designer (if not artistic), head of costume, editor/montage director, colorist, foley/sound effects editor, dialogue/mix editor.",
+    tablesNote:`(1) <strong>A Colombian protagonist or lead actor is always required regardless of participation percentage and cannot be alternated with any other role.</strong> Additionally and independently, Colombian lead creatives in key artistic positions are required per the table above. Both conditions must be met simultaneously — neither satisfies the other. (2) If the co-production is governed by an international co-production treaty signed by Colombia (e.g., AICOCI, bilateral treaties with France, Canada), the participation percentages may differ and are governed by the applicable treaty. (3) A Colombian director counts as two artistic participations. (4) Persons credited for each role must hold different positions. (5) The minimum Colombian economic participation to qualify as a national co-production is 20%.`,
+    tablesSource:"Source: Decree 1080/2015 Art. 2.10.1.7, as amended by Decree 525/2021 (Ministry of Culture of Colombia).",
+    funded100:"&#10003; 100% funded via 100/50",
+    modelDesc:"A leverage mechanism for Colombian film incentives that optimizes production budgets by converting foreign capital into 150% of its nominal value from day one. It transforms a standard incentive into a structural financing advantage — one that eliminates bridge financing, removes exchange risk, and makes the full production budget available at close.",
+    calcEyebrow:"Interactive Calculator",
+    calcTitle:"Structure your co-production",
+    sliderLbl:"Foreign investor contribution (USD)",
+    receiveLabel:"Capital received in:",
+    receiveOpts:["United States","Canada","Colombia"],
+    receiveNote:"The foreign investor may wire from any country. Reception in US, Canada, or Colombia — at the foreign partner's convenience.",
+    mechEyebrow:"Capital structure · The 100/50 model",
+    foreignLbl:"Foreign investor",foreignSub:"Wire from any country",
+    fundLbl:"Local Fund (50%)",fundSub:"JGA co-investment vehicle",
+    totalLbl:"Production budget",totalSub:"In escrow · available day one",
+    cicLbl:"CIC certificates",cicSub:"Fund's exclusive asset",
+    kpiLabels:["Budget multiplier","Budget available day one","Bridge financing","FX risk","Ordinary project cap"],
+    kpiVals:(f,t,cic)=>[`${(t/f).toFixed(2)}x`,`USD ${fmt(t)}*`,"None","None","~USD 2.3M"],
+    noteText:"* USD amounts are illustrative. The CIC effective credit rate (57.75%) reflects the 165% deduction at the 35% Colombian corporate tax rate. CIC certificates are the Fund's exclusive asset and form no part of the foreign investor's return.",
+    compEyebrow:"Comparison",
+    compTitle:"Why not FFC or CINA?",
+    compHeaders:["","FFC (Rebate)","CINA (Ley 1556)","Fund · Ley 814"],
+    compRows:[
+      ["Budget available before production starts","No","No","<span class='yes'>Yes — fully funded at close</span>"],
+      ["Budget multiplier on same foreign capital","1.0x","1.0x","<span class='yes'>1.5x</span>"],
+      ["Bridge financing required","Frequently","Frequently","<span class='yes'>Not required</span>"],
+      ["Incentive timing","3–6 months post-wrap","2–4 months post-wrap","<span class='yes'>Day one (capital in escrow)</span>"],
+      ["Exchange risk (COP/USD)","<span class='no'>Yes</span>","<span class='no'>Yes</span>","<span class='yes'>None</span>"],
+      ["DIAN / BanRep declaration","Required","Required","<span class='yes'>Not applicable</span>"],
+      ["Foreign investor receives incentive directly","~35% rebate, post-wrap","~30% (OTC sale), post-wrap","<span class='na'>No — Fund asset only</span>"],
+      ["Open call / permanent","Yes","Yes","Yes (subject to National Project approval)"],
+    ],
+    stepsEyebrow:"Transaction mechanics",
+    stepsTitle:"Step by step",
+    steps:[
+      {n:"1",key:false,action:"Film Investment Contract signed (Ley 814)",detail:"The Fund — as sole registered Ley 814 investor — signs the Film Investment Contract with the Colombian producer. The investment amount, escrow account details, and CIC allocation to the Fund are established.",legal:"Ley 814 · Decree 1080/2015 Art. 16"},
+      {n:"2",key:false,action:"Foreign investor wires capital to the Fund",detail:"Capital transfer from any country — received in the United States, Canada, or Colombia at the foreign partner's convenience. The Fund simultaneously contributes its own 50. Total deployable capital = 150.",legal:"Subscription Agreement · Numeral 1536 BanRep (if received in Colombia)"},
+      {n:"3",key:true,action:"Full production budget of 150 deposited into escrow",detail:`<span class="step-hi" style="display:block;">From this moment, the complete production budget is available in the escrow account — no waiting, no bridge financing, no exchange risk.</span>`,legal:"Escrow (Fiducia Mercantil) · Independent fiduciary entity"},
+      {n:"4",key:false,action:"Producer executes budget",detail:"All spending against the Ministry-approved line-item budget. The Fund is the sole registered Ley 814 investor. Production period proceeds normally.",legal:"National Project Recognition Resolution (DACMI / Ministry of Cultures)"},
+      {n:"5",key:false,action:"Producer submits certified expense report",detail:"Filed with the Ministry of Cultures after production wrap, with all supporting documentation per the approved budget.",legal:"Decree 1080/2015 Art. 17"},
+      {n:"6",key:false,action:"Fund receives CIC certificates — transaction complete",detail:"The Ministry of Cultures issues CIC certificates in full to the Fund. The certificates are the Fund's exclusive asset. No certificate, income, or derived right is transferred to the foreign investor or any related party. From the foreign investor's perspective, the transaction is fully complete at step 3.",legal:"Ley 814 Art. 16 · DACMI Resolution · Ley 964/2005"},
+    ],
+    legalEyebrow:"Legal framework",
+    legalTitle:"Key legal constraints",
+    legalCards:[
+      ["Foreign investor ≠ Ley 814 investor","Under Law 814, the foreign co-producer cannot be the registered investor. The Fund acts as the legally enabled intermediary."],
+      ["Fund independence required","No corporate relationship between the Fund and the producer, or between the Fund and the foreign investor that constitutes a co-production relationship."],
+      ["Budget is binding","All spending must follow the Ministry-approved line-item budget. Any deviation requires prior Ministry approval."],
+      ["Mandatory escrow","All invested capital must flow through and be disbursed by an independent fiduciary entity. The producer never receives funds directly."],
+      ["Investment caps","Ordinary project: up to ~USD 2.3M. Special project: up to ~USD 5.84M (requires prior theatrical exhibition record)."],
+      ["CIC exclusivity","CIC certificates and any income derived from them belong exclusively to the Fund. Zero transfer to foreign investor, co-producer, or any related party."],
+    ],
+    tlEyebrow:"Regulatory timeline",
+    tlTitle:"Timetable",
+    tlRows:[
+      {n:"1",label:"Filing with Ministry of Cultures / DACMI",time:"Week 0",key:false},
+      {n:"2",label:"Ministry review · possible clarification requests",time:"Wks 1–4",key:false},
+      {n:"3",label:"National Project Recognition Resolution issued",time:"Wks 4–10",key:false},
+      {n:"4",label:"Film Investment Contract + Escrow Agreement signed",time:"Resolution week",key:false},
+      {n:"5",label:"Foreign capital wired · Fund deposits 150 into escrow",time:"Wks 10–11",key:false},
+      {n:"6",label:"Full production budget available — filming may begin",time:"Day 1 of production",key:true},
+      {n:"7",label:"Production period · certified expense report submitted to Ministry",time:"Per production schedule",key:false},
+      {n:"8",label:"Ministry of Cultures issues CIC certificates to the Fund",time:"~30–45 days post-wrap",key:true},
+    ],
+    contactEyebrow:"Contact",
+
+    gapEyebrow:"Two use cases",
+    gapTitle:"As a budget enhancer · or to close a gap",
+    gapTab1:"Budget enhancer",
+    gapTab2:"Gap finance",
+    gapBudgetLbl:"Total production budget (USD)",
+    gapContribLbl:"100/50 contribution (foreign wires this amount)",
+    gapFundLabel:"Fund adds (50%)",
+    gapTotalLabel:"Capital unlocked via 100/50",
+    gapCoveredLabel:"% of total budget covered",
+    gapRemainingLabel:"Remaining to be funded",
+    gapNote1:"The 100/50 mechanism adds 50% to every dollar the foreign partner commits. Use it to increase the total available budget beyond what the foreign partner can wire alone.",
+    gapRebateNote:"By deploying the 100/50 mechanism, the foreign producer eliminates the need for a traditional cash rebate altogether. This structural shift has material consequences: no bridge financing is required, removing the cost and complexity of interims loans that typically carry 8–12% annual rates; no post-production rebate risk, since the capital is available from day one rather than contingent on regulatory approval; no exchange rate exposure on the incentive amount; and a materially higher effective production budget from the first day of production. The 50% additional capital available through the Fund is not a rebate — it is real, deployable capital that can be allocated to any line item in the approved budget.",
+    gapNote2:"If your budget is already partially funded — by equity, soft money, or other sources — the 100/50 closes the remaining gap. Enter the total budget and the 100/50 contribution to see how much of the gap it covers.",
+    disc:"Confidential business plan prepared by JGA Abogados for informational purposes only. This document does not constitute legal or tax advice. All figures are proportional and illustrative — to be scaled to the actual production budget.",
+    faqEyebrow:"Frequently Asked Questions",
+    faqTitle:"FAQ",
+    faqs:[
+      {q:"Can the foreign co-producer receive the CIC certificates directly?",a:"No. The Certificados de Inversión Cinematográfica are the exclusive asset of the local Fund. The foreign investor receives no Colombian instrument, certificate, or income derived from them. The CIC mechanism operates entirely within the Colombian entity."},
+      {q:"What happens if the production is not completed?",a:"The capital is held in a fiduciary trust with a specific purpose. The producer must account for every peso of the approved budget. The Ministry only issues CIC certificates on expenditure that has been formally certified. Incomplete production means uncertified expenditure — and no certificate issuance on that portion."},
+      {q:"How long does it take from first contact to having the budget available?",a:"Approximately 10–11 weeks: 4–10 weeks for the Ministry of Culture to issue the Proyecto Nacional resolution, plus approximately 1 week for the wire transfer and constitution of the fiduciary trust. From the moment the fiduciary is funded, the full production budget is available."},
+      {q:"Does the film have to be shot in Colombia?",a:"No. Law 814 does not require the shoot to take place in Colombia. The certifiable expenditure can include production abroad. In practice, most projects shoot in Colombia for structural and cost reasons — but it is not a legal requirement."},
+      {q:"What genres and formats are eligible?",a:"Fiction, documentary, and animation — both feature-length (largometraje) and short film (cortometraje). Each genre has different minimum Colombian artistic and technical participation requirements under Decree 525/2021."},
+      {q:"Is there an investment cap?",a:"Yes. Ordinary project (Proyecto Ordinario): up to approximately USD 2.3M. Special project (Proyecto Especial): up to approximately USD 5.84M — requires prior theatrical exhibition track record. Both categories are open on a rolling basis."},
+      {q:"Does Law 814 require a content-based cultural test?",a:"No. The evaluation is procedural and legal — not based on content. There is no cultural scoring or points system. The project must meet the structural requirements (producer independence, fiduciary trust, Colombian participation quotas) and obtain the Proyecto Nacional resolution from the Ministry."},
+      {q:"Can the foreign investor wire from outside Colombia?",a:"Yes. The foreign investor can wire from any country. Capital can be received in the United States, Canada, or Colombia — at the foreign partner's convenience."},
+    ],
+  },
+  es:{
+    eyebrow:"Colombia · Ley 814 de 2003",
+    heroTitle:"100 INVERTIDOS.<br><em>150 EN PANTALLA.</em>",
+    heroSub:"Un vehículo de coproducción estructuralmente eficiente bajo la Ley de Inversión Cinematográfica de Colombia. Más presupuesto desde el día uno — sin financiación puente, sin riesgo cambiario, sin esperas.",
+    badges:["Ley 814 · 2003","Crédito tributario 57,75%","Sin financiación puente","Sin riesgo cambiario","Presupuesto día 1"],
+    modelEyebrow:"El Modelo",
+    tablesEyebrow:"Decreto 1080/2015 modificado por el Decreto 525/2021 · Art. 2.10.1.7",
+    tablesTitle:"Requisitos de participación colombiana en coproducciones",
+    tablesIntro:"Las siguientes tablas establecen los cargos artísticos y técnicos colombianos mínimos requeridos para el reconocimiento como producto nacional (Certificado de Producto Nacional), según el porcentaje de participación económica colombiana y el tipo de obra. Estos requisitos aplican a las coproducciones de largometraje. Si la coproducción incluye un director colombiano, ese individuo equivale a dos participaciones artísticas.",
+    sineLabel:"Sine qua non — Requisito innegociable",
+    sineTitle:"Un actor protagonista o principal colombiano es siempre obligatorio.",
+    sineText:`El protagonista o actor principal colombiano es una <strong style="color:#fff;">condición imperativa</strong> a todo nivel de participación económica — no es intercambiable con ningún otro cargo y no puede ser sustituido, combinado ni compensado por ninguna otra posición artística o técnica. Además, el proyecto debe incluir <strong style="color:#fff;">creativos principales</strong> colombianos en posiciones clave. Ambas condiciones — protagonista o personaje principal (20% al 40%) <em style="color:var(--col);">y</em> creativos principales según el nivel de participación — son exigidas de forma independiente. Ninguna satisface a la otra.`,
+    table1Title:"Tabla 1 · Cargos artísticos — Largometraje",
+    table2Title:"Tabla 2 · Cargos técnicos — Largometraje",
+    tableHdrType:"Tipo de obra",
+    tableHdr1:"Participación económica CO 20–40%",
+    tableHdr2:"41–60%",
+    tableHdr3:">60%",
+    tableRows:["Ficción","Documental","Animación"],
+    tableArtRoles:["2 cargos","3 cargos","4 cargos"],
+    tableTechFiction:["3 cargos","5 cargos","6 cargos"],
+    tableTechOther:["2 cargos","3 cargos","4 cargos"],
+    tableArtNote:"<strong>Cargos artísticos elegibles:</strong> Director, guionista, director de fotografía, director de arte, <strong>actor protagonista/principal (siempre requerido al 20–40%)</strong>, actor de reparto con parlamento, director de casting, compositor musical.",
+    tableTechNote:"<strong>Cargos técnicos elegibles:</strong> Productor ejecutivo, director de producción, jefe de producción, camarógrafo, supervisor de sonido, diseñador de producción (si no es artístico), jefe de vestuario, director de montaje, colorista, editor de efectos/Foley, editor de diálogos/mezcla.",
+    tablesNote:`(1) <strong>Un protagonista o actor principal colombiano es siempre requerido independientemente del porcentaje de participación y no puede alternarse con ningún otro cargo.</strong> Además y de forma independiente, se requieren creativos principales colombianos en posiciones artísticas clave según la tabla. Ambas condiciones deben cumplirse simultáneamente — ninguna satisface a la otra. (2) Si la coproducción se rige por un tratado internacional de coproducción suscrito por Colombia, los porcentajes pueden diferir. (3) Un director colombiano equivale a dos participaciones artísticas. (4) Las personas acreditadas en cada cargo deben desempeñar funciones distintas. (5) La participación económica colombiana mínima es del 20%.`,
+    tablesSource:"Fuente: Decreto 1080/2015 Art. 2.10.1.7, modificado por el Decreto 525/2021 (Ministerio de Culturas de Colombia).",
+    funded100:"&#10003; 100% financiado vía 100/50",
+    modelDesc:"Un mecanismo de apalancamiento de los incentivos cinematográficos colombianos que permite optimizar los presupuestos de producción convirtiendo el capital extranjero en el 150% de su valor nominal desde el primer día. Transforma un incentivo estándar en una ventaja estructural de financiación — elimina la financiación puente, suprime el riesgo cambiario y pone el presupuesto completo disponible al cierre.",
+    calcEyebrow:"Calculadora interactiva",
+    calcTitle:"Estructura tu coproducción",
+    sliderLbl:"Aporte del inversor extranjero (USD)",
+    receiveLabel:"Capital recibido en:",
+    receiveOpts:["Estados Unidos","Canadá","Colombia"],
+    receiveNote:"El inversor extranjero puede girar desde cualquier país del mundo. La recepción del capital puede ser en EE.UU., Canadá o Colombia — a conveniencia del socio extranjero.",
+    mechEyebrow:"Estructura de capital · El modelo 100/50",
+    foreignLbl:"Inversor extranjero",foreignSub:"Giro desde cualquier país",
+    fundLbl:"Fondo local (50%)",fundSub:"Vehículo de inversión JGA",
+    totalLbl:"Presupuesto de producción",totalSub:"En fiducia · disponible día 1",
+    cicLbl:"Certificados CIC",cicSub:"Activo exclusivo del Fondo",
+    kpiLabels:["Multiplicador presupuestal","Presupuesto disponible día 1","Financiación puente","Riesgo cambiario","Tope proyecto ordinario"],
+    kpiVals:(f,t,cic)=>[`${(t/f).toFixed(2)}x`,`USD ${fmt(t)}*`,"Ninguna","Ninguno","~USD 2,3M"],
+    noteText:"* Los montos en USD son ilustrativos. La tasa efectiva del CIC (57,75%) refleja la deducción del 165% aplicada a la tarifa del 35% de renta. Los certificados CIC son activo exclusivo del Fondo y no forman parte del retorno del inversor extranjero.",
+    compEyebrow:"Comparación",
+    compTitle:"¿Por qué no el FFC o el CINA?",
+    compHeaders:["","FFC (Rebate)","CINA (Ley 1556)","Fondo · Ley 814"],
+    compRows:[
+      ["Presupuesto disponible antes del inicio de producción","No","No","<span class='yes'>Sí — fondeado al cierre</span>"],
+      ["Multiplicador presupuestal","1,0x","1,0x","<span class='yes'>1,5x</span>"],
+      ["Financiación puente requerida","Frecuentemente","Frecuentemente","<span class='yes'>No requerida</span>"],
+      ["Momento del incentivo","3–6 meses post-producción","2–4 meses post-producción","<span class='yes'>Día 1 (capital en fiducia)</span>"],
+      ["Riesgo cambiario (COP/USD)","<span class='no'>Sí</span>","<span class='no'>Sí</span>","<span class='yes'>Ninguno</span>"],
+      ["Declaración DIAN / BanRep","Requerida","Requerida","<span class='yes'>No aplica</span>"],
+      ["El inversor extranjero recibe el incentivo directamente","~35% rebate, post-producción","~30% (venta OTC), post-producción","<span class='na'>No — activo del Fondo únicamente</span>"],
+      ["Convocatoria permanente","Sí","Sí","Sí (sujeto a aprobación Proyecto Nacional)"],
+    ],
+    stepsEyebrow:"Mecánica de la transacción",
+    stepsTitle:"Paso a paso",
+    steps:[
+      {n:"1",key:false,action:"Se firma el Contrato de Inversión Cinematográfica (Ley 814)",detail:"El Fondo — como único inversionista registrado Ley 814 — firma el Contrato de Inversión con el productor colombiano. Se establece el monto de la inversión, la cuenta fiduciaria y la asignación de los CIC al Fondo.",legal:"Ley 814 · Decreto 1080/2015 Art. 16"},
+      {n:"2",key:false,action:"El inversor extranjero gira el capital al Fondo",detail:"Transferencia de capital desde cualquier país del mundo — recibida en EE.UU., Canadá o Colombia a conveniencia del socio. El Fondo aporta simultáneamente 50. Capital total a invertir = 150.",legal:"Contrato de Suscripción · Numeral 1536 BanRep (si se recibe en Colombia)"},
+      {n:"3",key:true,action:"Presupuesto de producción de 150 depositado en su totalidad en fiducia",detail:`<span class="step-hi" style="display:block;">Desde este momento, el presupuesto completo está disponible en la cuenta fiduciaria — sin esperas, sin financiación puente, sin riesgo cambiario.</span>`,legal:"Fiducia Mercantil · Entidad fiduciaria independiente"},
+      {n:"4",key:false,action:"El productor ejecuta el presupuesto",detail:"Todo el gasto conforme al presupuesto línea por línea aprobado por el Ministerio. El Fondo es el único inversionista registrado Ley 814.",legal:"Resolución de Reconocimiento de Proyecto Nacional (DACMI / Ministerio de Culturas)"},
+      {n:"5",key:false,action:"El productor presenta la relación de gastos certificada",detail:"Radicada ante el Ministerio de Culturas tras la producción, con toda la documentación de soporte según el presupuesto aprobado.",legal:"Decreto 1080/2015 Art. 17"},
+      {n:"6",key:false,action:"El Fondo recibe los CIC — transacción completa",detail:"El Ministerio de Culturas expide los Certificados CIC al 100% a nombre del Fondo. Los CIC son activo exclusivo del Fondo. Ningún certificado ni ingreso derivado se transfiere al inversor extranjero ni a ninguna parte vinculada. Desde la perspectiva del inversor extranjero, la transacción está completamente perfeccionada en el paso 3.",legal:"Ley 814 Art. 16 · Resolución DACMI · Ley 964/2005"},
+    ],
+    legalEyebrow:"Marco jurídico",
+    legalTitle:"Restricciones jurídicas clave",
+    legalCards:[
+      ["Extranjero ≠ inversionista Ley 814","Bajo la Ley 814, el coproductor extranjero no puede ser el inversionista registrado. El Fondo es el intermediario legalmente habilitado."],
+      ["Independencia del Fondo","No puede existir ninguna relación societaria entre el Fondo y la productora, ni entre el Fondo y el inversor extranjero que configure coproducción."],
+      ["Presupuesto vinculante","Todo el gasto debe ceñirse al presupuesto línea por línea aprobado por el Ministerio."],
+      ["Fiducia obligatoria","Todo el capital debe canalizarse a través de una entidad fiduciaria independiente. El productor nunca recibe los recursos directamente."],
+      ["Topes de inversión","Proyecto ordinario: hasta ~USD 2,3M. Proyecto especial: hasta ~USD 5,84M (requiere antecedentes de exhibición teatral)."],
+      ["Exclusividad de los CIC","Los CIC pertenecen exclusivamente al Fondo. Cero transferencia al inversor extranjero ni a ninguna parte vinculada."],
+    ],
+    tlEyebrow:"Cronograma regulatorio",
+    tlTitle:"Cronograma",
+    tlRows:[
+      {n:"1",label:"Radicación ante el Ministerio de Culturas / DACMI",time:"Semana 0",key:false},
+      {n:"2",label:"Revisión del Ministerio · posibles solicitudes de aclaración",time:"Sem. 1–4",key:false},
+      {n:"3",label:"Expedición de la Resolución de Reconocimiento de Proyecto Nacional",time:"Sem. 4–10",key:false},
+      {n:"4",label:"Firma del Contrato de Inversión + Contrato de Fiducia",time:"Semana de la resolución",key:false},
+      {n:"5",label:"Giro del capital extranjero · Fondo deposita 150 en fiducia",time:"Sem. 10–11",key:false},
+      {n:"6",label:"Presupuesto completo disponible — puede iniciar el rodaje",time:"Día 1",key:true},
+      {n:"7",label:"Período de producción · relación de gastos radicada ante el Ministerio",time:"Según cronograma",key:false},
+      {n:"8",label:"El Ministerio de Culturas expide los CIC al Fondo",time:"~30–45 días post-rodaje",key:true},
+    ],
+    contactEyebrow:"Contacto",
+
+    gapEyebrow:"Dos casos de uso",
+    gapTitle:"Para ampliar el presupuesto · o cerrar un gap",
+    gapTab1:"Adicional al presupuesto",
+    gapTab2:"Cierre de gap finance",
+    gapBudgetLbl:"Presupuesto total de producción (USD)",
+    gapContribLbl:"Aporte 100/50 (el extranjero gira este monto)",
+    gapFundLabel:"El Fondo aporta (50%)",
+    gapTotalLabel:"Capital desbloqueado vía 100/50",
+    gapCoveredLabel:"% del presupuesto total cubierto",
+    gapRemainingLabel:"Resto por financiar",
+    gapNote1:"El mecanismo 100/50 añade el 50% a cada dólar que compromete el socio extranjero. Úsalo para aumentar el presupuesto total disponible más allá de lo que el socio extranjero puede girar solo.",
+    gapRebateNote:"Al desplegar el mecanismo 100/50, el productor extranjero elimina por completo la necesidad de un rebate en efectivo tradicional. Este cambio estructural tiene consecuencias materiales: no se requiere financiación puente, eliminando el costo y la complejidad de los préstamos interinos que típicamente cargan tasas anuales del 8–12%; ningún riesgo de rebate post-producción, ya que el capital está disponible desde el primer día en lugar de ser contingente a aprobación regulatoria; ninguna exposición cambiaria sobre el monto del incentivo; y un presupuesto de producción efectivo materialmente más alto desde el primer día de producción. El 50% de capital adicional disponible a través del Fondo no es un rebate — es capital real y desplegable que puede destinarse a cualquier partida del presupuesto aprobado.",
+    gapNote2:"Si tu presupuesto ya está parcialmente financiado — por equity, soft money u otras fuentes — el 100/50 cierra el gap restante. Ingresa el presupuesto total y el aporte 100/50 para ver qué porcentaje del gap cubre.",
+    disc:"Plan de negocios confidencial preparado por JGA Abogados con fines informativos exclusivamente. No constituye asesoría legal ni tributaria. Todas las cifras son proporcionales e ilustrativas.",
+    faqEyebrow:"Preguntas frecuentes",
+    faqTitle:"FAQ",
+    faqs:[
+      {q:"¿Puede el coproductor extranjero recibir los CIC directamente?",a:"No. Los Certificados de Inversión Cinematográfica son activo exclusivo del Fondo local. El inversor extranjero no recibe ningún instrumento colombiano, certificado ni ingreso derivado de ellos. El mecanismo CIC opera íntegramente dentro de la entidad colombiana."},
+      {q:"¿Qué ocurre si la producción no se completa?",a:"El capital está en fiducia con destinación específica. El productor debe rendir cuentas por cada peso del presupuesto aprobado. El Ministerio solo expide los CIC sobre gastos efectivamente certificados. Producción incompleta equivale a gasto no certificado — y por tanto, sin expedición de certificados sobre ese monto."},
+      {q:"¿Cuánto tiempo toma desde el primer contacto hasta tener el presupuesto disponible?",a:"Aproximadamente 10–11 semanas: 4–10 semanas para que el Ministerio de Culturas expida la Resolución de Reconocimiento de Proyecto Nacional, más aproximadamente 1 semana para el giro y la constitución de la fiducia. Desde que se fondea la fiducia, el presupuesto completo está disponible."},
+      {q:"¿Tiene que rodarse en Colombia?",a:"No. La Ley 814 no exige que el rodaje sea en Colombia. El gasto certificable puede incluir producción en el exterior. En la práctica, la mayoría de los proyectos ruedan en Colombia por razones estructurales y de costos — pero no es un requisito legal."},
+      {q:"¿Qué géneros y formatos son elegibles?",a:"Ficción, documental y animación — tanto largometraje como cortometraje. Cada género tiene requerimientos mínimos distintos de participación artística y técnica colombiana bajo el Decreto 525/2021."},
+      {q:"¿Existe un tope de inversión?",a:"Sí. Proyecto ordinario: hasta ~USD 2,3M. Proyecto especial: hasta ~USD 5,84M — requiere antecedentes de exhibición teatral. Ambas categorías tienen convocatoria permanente."},
+      {q:"¿La Ley 814 exige un test cultural de contenido?",a:"No. La evaluación es procedimental y jurídica — no basada en contenido. No existe sistema de puntuación cultural. El proyecto debe cumplir los requisitos estructurales (independencia del productor, fiducia, cuotas de participación colombiana) y obtener la Resolución de Reconocimiento del Ministerio."},
+      {q:"¿Puede el inversor extranjero girar desde fuera de Colombia?",a:"Sí. El inversor puede girar desde cualquier país del mundo. El capital puede recibirse en Estados Unidos, Canadá o Colombia — a conveniencia del socio extranjero."},
+    ],
+  }
+};
+
+let lang="en", foreign=100, totalBudget=1000, gap100pct=50;
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+
+
+function buildGapSection(t) {
+  const foreignAmt = gap100pct / 100 * totalBudget * 1000;
+  const fundAmt = foreignAmt * 0.5;
+  const unlocked = foreignAmt + fundAmt;
+  const pctCovered = Math.min(100, unlocked / (totalBudget * 1000) * 100);
+  const remaining = Math.max(0, totalBudget * 1000 - unlocked);
+  const barColor = pctCovered >= 100 ? 'var(--vd)' : pctCovered > 66 ? 'var(--az)' : 'var(--gold)';
+  const coverColor = pctCovered >= 100 ? 'var(--vd)' : 'var(--w)';
+  const coverTextColor = pctCovered >= 100 ? '#fff' : 'var(--k)';
+  const coverLabelColor = pctCovered >= 100 ? 'rgba(255,255,255,.6)' : 'var(--g4)';
+
+  return `
+  <div class="calc-wrap">
+    <div class="sec-eyebrow">${t.gapEyebrow}</div>
+    <div class="sec-title">${t.gapTitle}</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:0;">
+      <div style="background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--az);padding:1rem 1.1rem;">
+        <div style="font-size:.48rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--az);margin-bottom:.6rem;">${t.gapTab1}</div>
+        <div style="font-size:.74rem;color:#555;line-height:1.75;">${t.gapNote1}</div>
+      </div>
+      <div style="background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--gold);padding:1rem 1.1rem;">
+        <div style="font-size:.48rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;">${t.gapTab2}</div>
+        <div style="font-size:.74rem;color:#555;line-height:1.75;">${t.gapNote2}</div>
+      </div>
+    </div>
+  </div>
+  <div class="mechanic" style="margin:0;">
+    <div class="slider-wrap">
+      <div class="slider-top">
+        <span class="slider-lbl" style="color:#fff;font-weight:700;font-size:.85rem;">${t.gapBudgetLbl}</span>
+        <span class="slider-val" style="color:#fff;">USD ${fmt(totalBudget * 1000)}</span>
+      </div>
+      <input type="range" min="100" max="5000" step="10" value="${totalBudget}" oninput="setTotalBudget(+this.value)" style="accent-color:var(--col);">
+      <div style="display:flex;justify-content:space-between;font-size:.48rem;font-weight:500;color:rgba(255,255,255,.35);letter-spacing:.06em;margin-top:.2rem;"><span>USD 100K</span><span>USD 1.25M</span><span>USD 2.5M</span><span>USD 5M</span></div>
+    </div>
+
+    <div class="slider-wrap">
+      <div class="slider-top">
+        <span class="slider-lbl" style="color:#fff;font-weight:700;font-size:.85rem;">${t.gapContribLbl}</span>
+        <span class="slider-val" style="color:var(--col);">USD ${fmt(foreignAmt)}</span>
+      </div>
+      <input type="range" min="1" max="100" step="1" value="${gap100pct}" oninput="setGap100(+this.value)" style="accent-color:var(--col);">
+      <div style="display:flex;justify-content:space-between;font-size:.48rem;font-weight:500;color:rgba(255,255,255,.35);letter-spacing:.06em;margin-top:.2rem;"><span>1%</span><span>25%</span><span>50%</span><span>100%</span></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:.7rem;">
+      <div style="background:var(--w);padding:.8rem .9rem;">
+        <div class="kpi-lbl" style="color:var(--g4);margin-bottom:.25rem;">${t.gapFundLabel}</div>
+        <div style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:800;color:var(--az);">USD ${fmt(fundAmt)}</div>
+      </div>
+      <div style="background:var(--az);padding:.8rem .9rem;">
+        <div class="kpi-lbl" style="color:rgba(255,255,255,.5);margin-bottom:.25rem;">${t.gapTotalLabel}</div>
+        <div style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:800;color:var(--col);">USD ${fmt(unlocked)}</div>
+      </div>
+      <div style="background:${coverColor};padding:.8rem .9rem;">
+        <div class="kpi-lbl" style="color:${coverLabelColor};margin-bottom:.25rem;">${t.gapCoveredLabel}</div>
+        <div style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:800;color:${coverTextColor};">${pctCovered.toFixed(1)}%</div>
+      </div>
+    </div>
+
+    <div style="height:5px;background:var(--line);overflow:hidden;border-radius:2px;margin-bottom:.45rem;">
+      <div style="height:100%;background:${barColor};width:${pctCovered}%;transition:width .3s;border-radius:2px;"></div>
+    </div>
+    ${remaining > 0
+      ? '<div style="font-size:.7rem;color:rgba(255,255,255,.5);text-align:right;">' + t.gapRemainingLabel + ': <strong style="color:#fff">USD ' + fmt(remaining) + '</strong></div>'
+      : '<div style="font-size:.7rem;color:var(--col);font-weight:700;text-align:right;">&#10003; 100% funded via 100/50</div>'
+    }
+    <div style="background:rgba(255,255,255,.08);border-left:3px solid var(--col);padding:.9rem 1rem;margin-top:1.2rem;font-size:.75rem;color:rgba(255,255,255,.8);line-height:1.75;text-align:justify;">${t.gapRebateNote}</div>
+  </div>`;
+}
+
+function render(){
+  document.body.className='lang-'+lang;
+  const t=T[lang];
+  const fund=foreign*0.5;
+  const total=foreign+fund;
+  const cic=total*0.5775;
+  const app=document.getElementById("app");
+  app.innerHTML=`
+  <!-- LANG BAR -->
+  <div class="lang-bar no-print">
+    <div class="brand-wrap">
+      <div class="brand-jga">JGA</div>
+      <div class="brand-sub">BUSINESS · INVESTMENT<br>IP-ENTERTAINMENT LAW</div>
+    </div>
+    <div class="lang-right">
+      <button class="print-btn" onclick="generatePDF()" id="pdf-btn">⬇ PDF</button>
+      <div class="lang-btns">
+        ${["en","es"].map(l=>`<button class="lang-btn${lang===l?" on":""}" onclick="setLang('${l}')">${l.toUpperCase()}</button>`).join("")}
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-eyebrow">${t.eyebrow}</div>
+    <div class="hero-title">${t.heroTitle}</div>
+    <div class="hero-sub">${t.heroSub}</div>
+    <div class="hero-badges">${t.badges.map((b,i)=>`<span class="badge${i<3?" hi":""}">${b}</span>`).join("")}</div>
+  </div>
+
+  <!-- MODEL DESC -->
+  <div style="background:var(--w);border-bottom:1px solid var(--line);padding:1.4rem 2rem .8rem;">
+    <div style="font-size:.5rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--az);margin-bottom:.5rem;">The Model</div>
+    <div style="font-size:.92rem;font-weight:400;color:#444;line-height:1.75;text-align:justify;hyphens:auto;">${t.modelDesc}</div>
+  </div>
+
+  <!-- CALCULATOR -->
+  <div class="calc-wrap">
+    <div class="sec-title">${t.calcTitle}</div>
+
+    <div class="slider-wrap">
+      <div class="slider-top">
+        <span class="slider-lbl">${t.sliderLbl}</span>
+        <span class="slider-val">USD ${fmt(foreign * 1000)}</span>
+      </div>
+      <input type="range" min="10" max="5000" step="10" value="${foreign}" oninput="setForeign(+this.value)">
+      <div class="slider-ticks"><span>USD 10K</span><span>USD 1M</span><span>USD 2.5M</span><span>USD 5M</span></div>
+    </div>
+
+    <div style="background:var(--warm);border-left:3px solid var(--az);padding:.6rem .9rem;margin-bottom:0;font-size:.72rem;color:#444;line-height:1.6;">${t.receiveNote}</div>
+  </div>
+
+  <!-- MECHANIC -->
+  <div class="mechanic" style="margin-bottom:0;">
+      <div class="mech-eyebrow">${t.mechEyebrow}</div>
+      <div class="mech-flow">
+        <div class="mech-block foreign">
+          <div class="mb-lbl light">${t.foreignLbl}</div>
+          <div class="mb-val light">USD ${fmt(foreign*1000)}</div>
+          <div class="mb-sub light">${t.foreignSub}</div>
+        </div>
+        <div class="mech-op plus">+</div>
+        <div class="mech-block fund">
+          <div class="mb-lbl light">${t.fundLbl}</div>
+          <div class="mb-val light">USD ${fmt(fund*1000)}</div>
+          <div class="mb-sub light">${t.fundSub}</div>
+        </div>
+        <div class="mech-op eq">=</div>
+        <div class="mech-block total">
+          <div class="mb-lbl dark">${t.totalLbl}</div>
+          <div class="mb-val dark">USD ${fmt(total*1000)}</div>
+          <div class="mb-sub dark">${t.totalSub}</div>
+        </div>
+
+      </div>
+      <div class="kpi-grid">
+        ${t.kpiLabels.map((lbl,i)=>{
+          const vals=t.kpiVals(foreign,total,cic);
+          return`<div class="kpi-cell"><div class="kpi-lbl">${lbl}</div><div class="kpi-val${i===0?" gold":i===1?" green":""}">${vals[i]}</div></div>`;
+        }).join("")}
+      </div>
+    </div>
+  <div class="note" style="padding:1.2rem 2rem;background:var(--w);border-bottom:1px solid var(--line);">${t.noteText}</div>
+
+
+  ${buildGapSection(t)}
+
+  <!-- COMPARISON -->
+  <div class="comp-wrap">
+    <div class="sec-eyebrow">${t.compEyebrow}</div>
+    <div class="sec-title">${t.compTitle}</div>
+    <div style="overflow-x:auto;">
+    <table class="comp-table" style="min-width:520px;">
+      <thead><tr>${t.compHeaders.map((h,i)=>`<th${i===3?' class="hi"':''}>${h}</th>`).join("")}</tr></thead>
+      <tbody>
+        ${t.compRows.map(r=>`<tr><td class="metric">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="hi">${r[3]}</td></tr>`).join("")}
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <!-- STEPS -->
+  <div class="steps-wrap">
+    <div class="sec-eyebrow">${t.stepsEyebrow}</div>
+    <div class="sec-title">${t.stepsTitle}</div>
+    ${t.steps.map(s=>`
+      <div class="step">
+        <div class="step-num${s.key?" key":""}">${s.n}</div>
+        <div class="step-body">
+          <div class="step-action">${s.action}</div>
+          <div class="step-detail">${s.detail}</div>
+          <div class="step-legal">${s.legal}</div>
+        </div>
+      </div>
+    `).join("")}
+  </div>
+
+<div class="show-en">
+  <!-- COLOMBIAN REQUIREMENTS -->
+  <div class="steps-wrap dark-steps" style="background:var(--az);border-top:none;padding:1.6rem;border-bottom:none;">
+    <div class="sec-eyebrow" style="color:rgba(255,255,255,.5);">Colombian Law 814 · Requirements</div>
+    <div class="sec-title" style="color:#fff;">Structural conditions for Law 814 eligibility</div>
+
+    <div class="step">
+      <div class="step-num key">A</div>
+      <div class="step-body">
+        <div class="step-action">Colombian lead creative attachment</div>
+        <div class="step-detail">The project must have a Colombian protagonist in a creative lead role — director or screenwriter. This is a substantive eligibility condition, not a formality. The attachment must be genuine and reflected in the contractual structure. Depending on the Colombian percentage of economic participation, additional artistic and technical roles are required under Art. 2.10.1.7 of Decree 1080/2015 (as modified by Decree 525/2021). See the participation tables at the end of this document.</div>
+        <div class="step-legal">Ley 814/2003 Art. 3 · Decreto 1080/2015 · DACMI criteria</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num key">B</div>
+      <div class="step-body">
+        <div class="step-action">Co-production agreement</div>
+        <div class="step-detail">A formal co-production contract between the Colombian producer and the foreign partner, establishing rights, obligations, budget allocation, and the roles of each party. Required documentation for the National Project Recognition application before DACMI.</div>
+        <div class="step-legal">Decreto 1080/2015 Art. 16 · DACMI application requirements</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num key">C</div>
+      <div class="step-body">
+        <div class="step-action">Screenplay rights assignment to the Colombian party</div>
+        <div class="step-detail">The screenplay rights — or a production license — must be held by the Colombian producer at the time of filing. This assignment may be conditional: it can be structured to apply exclusively for purposes of the film's production, with rights reverting to the original holder upon delivery of the completed film (retroactive assignment clause). This structure is fully valid under Colombian law and routinely used.</div>
+        <div class="step-legal">Ley 23/1982 · Decisión Andina 351 · Standard practice under Ley 814</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num" style="background:var(--gold);color:#fff;">D</div>
+      <div class="step-body">
+        <div class="step-action">Colombian equity investor participation</div>
+        <div class="step-detail">In our standard structure, a Colombian equity investor (a Colombian investment vehicle) invests in the project under Ley 814. The investor receives: (i) a CIC certificate for the full investment amount; (ii) a proportional equity participation in net revenues. As the CIC returns capital via the tax credit, the investor's participation reduces through contractual milestones — from a full equity position at Day 1, to a residual profit-share post-CIC delivery (typically ~1–2% of net revenues). This mechanism aligns the Colombian investor's incentive with the project's commercial success while providing day-one capital security.</div>
+        <div class="step-legal">Ley 814/2003 · Standard investment agreement · Annex 1 (waterfall)</div>
+      </div>
+    </div>
+  </div></div>
+  </div></div>
+<div class="show-es">
+  <!-- COLOMBIAN REQUIREMENTS ES -->
+  <div class="steps-wrap dark-steps" style="background:var(--az);border-top:none;padding:1.6rem;border-bottom:none;">
+    <div class="sec-eyebrow" style="color:rgba(255,255,255,.5);">Ley 814 de Colombia · Requisitos</div>
+    <div class="sec-title" style="color:#fff;">Condiciones estructurales de elegibilidad bajo Ley 814</div>
+
+    <div class="step">
+      <div class="step-num key">A</div>
+      <div class="step-body">
+        <div class="step-action">Protagonismo creativo colombiano</div>
+        <div class="step-detail">El proyecto debe contar con un protagonista colombiano en un rol creativo principal — director o guionista. Es una condición de elegibilidad sustantiva, no una formalidad. El vínculo debe ser real y reflejarse en la estructura contractual. Dependiendo del porcentaje de participación económica colombiana, se requieren cargos artísticos y técnicos adicionales bajo el Art. 2.10.1.7 del Decreto 1080/2015 (modificado por el Decreto 525/2021). Ver las tablas de participación al final de este documento.</div>
+        <div class="step-legal">Ley 814/2003 Art. 3 · Decreto 1080/2015 · Criterios DACMI</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num key">B</div>
+      <div class="step-body">
+        <div class="step-action">Contrato de coproducción</div>
+        <div class="step-detail">Un contrato formal de coproducción entre el productor colombiano y el socio extranjero, que establezca derechos, obligaciones, distribución del presupuesto y roles de cada parte. Documento requerido para la solicitud de Reconocimiento de Proyecto Nacional ante DACMI.</div>
+        <div class="step-legal">Decreto 1080/2015 Art. 16 · Requisitos de radicación DACMI</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num key">C</div>
+      <div class="step-body">
+        <div class="step-action">Cesión de derechos del guion a la parte colombiana</div>
+        <div class="step-detail">Los derechos sobre el guion — o una licencia de producción — deben estar en cabeza del productor colombiano al momento de la radicación. Esta cesión puede ser condicional: puede estructurarse para aplicar exclusivamente a los efectos de la producción de la película, retrotrayéndose los derechos al titular original una vez entregada la obra terminada. Esta estructura es plenamente válida en derecho colombiano y de uso corriente bajo Ley 814.</div>
+        <div class="step-legal">Ley 23/1982 · Decisión Andina 351 · Práctica estándar Ley 814</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num" style="background:var(--gold);color:#fff;">D</div>
+      <div class="step-body">
+        <div class="step-action">Participación de equity del inversionista colombiano</div>
+        <div class="step-detail">En nuestra estructura estándar, un inversionista colombiano (vehículo de inversión) invierte en el proyecto bajo Ley 814. El inversionista recibe: (i) un certificado CIC por el monto total de la inversión; (ii) una participación proporcional en los ingresos netos. A medida que el CIC restituye el capital, la participación se reduce por hitos contractuales — de una posición de equity plena en el Día 1, a una participación residual post-CIC (~1–2% de ingresos netos). Este mecanismo alinea el incentivo del inversionista colombiano con el éxito comercial del proyecto, garantizando al mismo tiempo seguridad de capital desde el día uno.</div>
+        <div class="step-legal">Ley 814/2003 · Contrato de inversión estándar · Anexo 1 (waterfall)</div>
+      </div>
+    </div>
+  </div></div>
+  <!-- LEGAL -->
+  <div class="legal-wrap">
+    <div class="sec-eyebrow">${t.legalEyebrow}</div>
+    <div class="sec-title">${t.legalTitle}</div>
+    <div class="legal-grid">
+      ${t.legalCards.map(([title,text])=>`
+        <div class="legal-card">
+          <div class="legal-card-title">${title}</div>
+          <div class="legal-card-text">${text}</div>
+        </div>
+      `).join("")}
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="tl-wrap">
+    <div class="sec-eyebrow">${t.tlEyebrow}</div>
+    <div class="sec-title">${t.tlTitle}</div>
+    ${t.tlRows.map(r=>`
+      <div class="tl-row${r.key?" key":""}">
+        <div class="tl-num">${r.n}</div>
+        <div class="tl-label">${r.label}</div>
+        <div class="tl-time">${r.time}</div>
+      </div>
+    `).join("")}
+  </div>
+
+  <!-- DECRETO 525 TABLES -->
+  <div style="background:var(--cream);padding:1.6rem;border-top:3px solid var(--az);">
+    <div style="font-size:.5rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--az);margin-bottom:.4rem;">${t.tablesEyebrow}</div>
+    <div style="font-family:'Montserrat',sans-serif;font-size:1.2rem;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;color:var(--k);margin-bottom:.3rem;">${t.tablesTitle}</div>
+    <div style="font-size:.78rem;color:#555;line-height:1.7;margin-bottom:1.4rem;text-align:justify;">${t.tablesIntro}</div>
+
+    <div style="background:var(--az);padding:1.1rem 1.4rem;margin-bottom:1.4rem;border-left:5px solid var(--col);">
+      <div style="font-size:.52rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--col);margin-bottom:.5rem;">${t.sineLabel}</div>
+      <div style="font-family:'Montserrat',sans-serif;font-size:.95rem;font-weight:800;color:#fff;line-height:1.3;margin-bottom:.6rem;text-transform:uppercase;letter-spacing:-.01em;">${t.sineTitle}</div>
+      <div style="font-size:.78rem;color:rgba(255,255,255,.85);line-height:1.75;text-align:justify;">${t.sineText}</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.2rem;">
+
+      <div>
+        <div style="font-size:.55rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--az);border-bottom:2px solid var(--az);padding-bottom:.3rem;margin-bottom:.6rem;">${t.table1Title}</div>
+        <table style="width:100%;border-collapse:collapse;font-size:.75rem;">
+          <thead>
+            <tr style="background:var(--az);">
+              <th style="padding:.5rem .7rem;text-align:left;color:rgba(255,255,255,.6);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.15);">${t.tableHdrType}</th>
+              <th style="padding:.5rem .7rem;text-align:center;color:var(--col);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.15);">${t.tableHdr1}</th>
+              <th style="padding:.5rem .7rem;text-align:center;color:var(--col);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.15);">${t.tableHdr2}</th>
+              <th style="padding:.5rem .7rem;text-align:center;color:var(--col);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">${t.tableHdr3}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${t.tableRows.map((r,i) => '<tr style="background:' + (i%2===0?'var(--w)':'var(--cream)') + ';border-bottom:1px solid var(--line);">'
+              + '<td style="padding:.45rem .7rem;font-weight:600;border-right:1px solid var(--line);">' + r + '</td>'
+              + '<td style="padding:.45rem .7rem;text-align:center;border-right:1px solid var(--line);">' + t.tableArtRoles[0] + '</td>'
+              + '<td style="padding:.45rem .7rem;text-align:center;border-right:1px solid var(--line);">' + t.tableArtRoles[1] + '</td>'
+              + '<td style="padding:.45rem .7rem;text-align:center;font-weight:700;color:var(--az);">' + t.tableArtRoles[2] + '</td>'
+              + '</tr>').join("")}
+          </tbody>
+        </table>
+        <div style="font-size:.65rem;color:#777;margin-top:.5rem;line-height:1.6;">${t.tableArtNote}</div>
+      </div>
+
+      <div>
+        <div style="font-size:.55rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--az);border-bottom:2px solid var(--az);padding-bottom:.3rem;margin-bottom:.6rem;">${t.table2Title}</div>
+        <table style="width:100%;border-collapse:collapse;font-size:.75rem;">
+          <thead>
+            <tr style="background:var(--az);">
+              <th style="padding:.5rem .7rem;text-align:left;color:rgba(255,255,255,.6);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.15);">${t.tableHdrType}</th>
+              <th style="padding:.5rem .7rem;text-align:center;color:var(--col);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.15);">${t.tableHdr1}</th>
+              <th style="padding:.5rem .7rem;text-align:center;color:var(--col);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.15);">${t.tableHdr2}</th>
+              <th style="padding:.5rem .7rem;text-align:center;color:var(--col);font-size:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">${t.tableHdr3}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${t.tableRows.map((r,i) => '<tr style="background:' + (i%2===0?'var(--w)':'var(--cream)') + ';border-bottom:1px solid var(--line);">'
+              + '<td style="padding:.45rem .7rem;font-weight:600;border-right:1px solid var(--line);">' + r + '</td>'
+              + '<td style="padding:.45rem .7rem;text-align:center;border-right:1px solid var(--line);">' + (i===0 ? t.tableTechFiction[0] : t.tableTechOther[0]) + '</td>'
+              + '<td style="padding:.45rem .7rem;text-align:center;border-right:1px solid var(--line);">' + (i===0 ? t.tableTechFiction[1] : t.tableTechOther[1]) + '</td>'
+              + '<td style="padding:.45rem .7rem;text-align:center;font-weight:700;color:var(--az);">' + (i===0 ? t.tableTechFiction[2] : t.tableTechOther[2]) + '</td>'
+              + '</tr>').join("")}
+          </tbody>
+        </table>
+        <div style="font-size:.65rem;color:#777;margin-top:.5rem;line-height:1.6;">${t.tableTechNote}</div>
+      </div>
+    </div>
+
+    <div style="background:var(--warm);border-left:3px solid var(--gold);padding:.7rem 1rem;font-size:.72rem;color:#555;line-height:1.65;text-align:justify;">
+      ${t.tablesNote}
+      <br><em>${t.tablesSource}</em>
+    </div>
+  </div>
+
+    <!-- FAQ -->
+  <div class="faq-wrap no-print">
+    <div class="sec-eyebrow">${t.faqEyebrow}</div>
+    <div style="font-family:'Montserrat',sans-serif;font-size:1.2rem;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;color:var(--k);margin-bottom:1rem;">${t.faqTitle}</div>
+    ${t.faqs.map((f,i)=>`
+    <div class="faq-item" id="faq-${i}">
+      <div class="faq-q" onclick="toggleFaq(${i})">${f.q}</div>
+      <div class="faq-a">${f.a}</div>
+    </div>`).join("")}
+  </div>
+
+  <!-- FLOATING CTA -->
+  <div class="fab">
+    <a class="fab-btn fab-wa" href="https://wa.me/573006674956" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <a class="fab-btn fab-mail" href="mailto:a.jaramillo@jgaabogados.com" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      Email
+    </a>
+  </div>
+
+    <!-- CONTACT -->
+  <div class="contact-wrap">
+    <div class="contact-grid">
+      <div class="contact-jga">
+        <div class="contact-jga-name">JGA<br>ABOGADOS</div>
+        <div class="contact-jga-tagline">BUSINESS · INVESTMENT<br>IP-ENTERTAINMENT LAW<br>INVESTMENT &amp; INTERNATIONAL COPRODUCTION AND FINANCE</div>
+      </div>
+      <div class="contact-details">
+        <div class="contact-details-title">${t.contactEyebrow}</div>
+        <div class="contact-line">Andrés Jaramillo Gallego</div>
+        <div class="contact-line"><a href="mailto:a.jaramillo@jgaabogados.com">a.jaramillo@jgaabogados.com</a></div>
+        <div class="contact-line"><a href="tel:+573006674956">+57 300 667 4956</a></div>
+        <div class="contact-line" style="margin-top:.5rem;color:rgba(255,255,255,.45);font-size:.7rem;">Bogotá, Colombia</div>
+      </div>
+      <div class="contact-disc">${t.disc}</div>
+    </div>
+
+  `;
+}
+
+// URL lang persistence
+const urlParams = new URLSearchParams(window.location.search);
+if(urlParams.get("lang")) lang = urlParams.get("lang");
+
+function setLang(l){
+  lang=l;
+  const url=new URL(window.location);
+  url.searchParams.set("lang",l);
+  window.history.replaceState({},"",url);
+  render();
+}
+function setForeign(v){foreign=v;render();}
+function setTotalBudget(v){totalBudget=v;render();}
+function setGap100(v){gap100pct=v;render();}
+
+function toggleFaq(i){
+  const el=document.getElementById("faq-"+i);
+  if(el) el.classList.toggle("open");
+}
+
+function generatePDF(){
+  const btn=document.getElementById("pdf-btn");
+  btn.textContent="⏳ Generando...";
+  btn.disabled=true;
+  document.querySelectorAll(".no-print").forEach(el=>el.style.visibility="hidden");
+  html2pdf().set({
+    margin:[10,12,10,12],
+    filename:"Colombia-Law814-JGA.pdf",
+    image:{type:"jpeg",quality:0.97},
+    html2canvas:{scale:2,useCORS:true,letterRendering:true},
+    jsPDF:{unit:"mm",format:"a4",orientation:"portrait"},
+    pagebreak:{mode:["avoid-all","css"]}
+  }).from(document.getElementById("app")).save().then(()=>{
+    document.querySelectorAll(".no-print").forEach(el=>el.style.visibility="");
+    btn.textContent="⬇ PDF";
+    btn.disabled=false;
+  }).catch(()=>{
+    document.querySelectorAll(".no-print").forEach(el=>el.style.visibility="");
+    btn.textContent="⬇ PDF";
+    btn.disabled=false;
+    window.print();
+  });
+}
+
+render();
+</script>
+</body>
+</html>
